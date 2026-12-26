@@ -19,3 +19,10 @@ curl http://localhost:8080/greet
 ![Maven package](captures/01-maven-package.png)
 
 > **Remarque :** Docker Desktop n'était pas démarré sur ce poste lors de la génération. Les étapes `docker build` / `docker run` et la comparaison de tailles (`1.0` vs `2.0`) nécessitent Docker Desktop actif.
+
+## Captures GitHub réelles
+
+**Figure 02 — Page principale du dépôt GitHub.**
+
+![Dépôt GitHub Lab 11](captures/02-github-repo.png)
+
