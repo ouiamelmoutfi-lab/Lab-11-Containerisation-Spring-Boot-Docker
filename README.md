@@ -114,18 +114,4 @@ Réalisation complète et réelle du Lab 11 avec **Java, Maven `3.9.9` et Docker
 
 ![Greet Bonjour](captures/25-bonjour.png)
 
-## Note sur PostgreSQL (Étape 12)
 
-La connexion à un conteneur PostgreSQL sur le réseau `demo-net` (`postgres:15-alpine`) s'effectue avec :
-
-```bash
-docker network create demo-net
-docker run -d --name pg-demo --network demo-net -e POSTGRES_USER=admin -e POSTGRES_PASSWORD=secret -e POSTGRES_DB=mydb postgres:15-alpine
-docker run -d --name spring-demo --network demo-net -p 8091:8080 -e SPRING_DATASOURCE_URL=jdbc:postgresql://pg-demo:5432/mydb -e SPRING_DATASOURCE_USERNAME=admin -e SPRING_DATASOURCE_PASSWORD=secret spring-boot-demo:2.0
-```
-
-## Capture GitHub réelle
-
-**Figure 26 — Page principale du dépôt GitHub.**
-
-![Dépôt GitHub Lab 11](captures/30-github-repo.png)
